@@ -2,6 +2,8 @@ using System;
 using System.Collections.Generic;
 using System.Linq;
 using System.Text.RegularExpressions;
+using System.IO;
+using System.Threading.Tasks;
 
 namespace Termos
 {
@@ -11,8 +13,21 @@ namespace Termos
 		{
 			Console.Clear();
 			Console.ForegroundColor = ConsoleColor.Green;
-			Logo();
 			
+		}
+
+		public static void Boot()
+		{
+			Console.WriteLine("Kodanjf1313");
+			Thread.Sleep(2);
+			Console.Clear();
+			Screen();
+		}
+
+		public static void Screen()
+		{
+			Console.Clear();
+			Logo();
 		}
 
 		public static void Logo()
@@ -55,6 +70,10 @@ namespace Termos
 			if (InputS2 == "#CLOCK")
 			{
 				Clock();
+			}
+			if (InputS2 == "#READFILE")
+			{
+				Read();
 			}
             else
             {
@@ -110,6 +129,12 @@ namespace Termos
 					Console.WriteLine(TimeC.ToString("\nHH:mm \n"));
 				}
 			}
+			Input();
+		}
+		public static void Read()
+		{
+			string fileText = File.ReadAllText("Text.txt");
+			Console.WriteLine(fileText);
 			Input();
 		}
 		//public static void Game()
