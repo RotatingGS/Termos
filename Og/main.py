@@ -12,12 +12,12 @@ Running = True
 
 AddFile = "Idk"
 
-def ClockApp():
-    pygame.init()
-    ClockDisplay = pygame.display.set_mode((XY, XY))
-    pygame.display.set_caption("Clock")
-    ClockDisplay.fill((155, 155, 155))
-    pygame.display.update()
+#def ClockApp():
+    #pygame.init()
+    #ClockDisplay = pygame.display.set_mode((XY, XY))
+    #pygame.display.set_caption("Clock")
+    #ClockDisplay.fill((155, 155, 155))
+    #pygame.display.update()
 
 def Close():
     global Running
@@ -86,8 +86,8 @@ def BootCommand():
     elif (An == "#Write"):
         Write()
 
-    elif (An == "#Clock"):
-        ClockApp()
+    #elif (An == "#Clock"):
+        #ClockApp()
 
     elif (An == "#Read"):
         Read()
