@@ -9,6 +9,7 @@ namespace Termos
 	{
 		public static void Main(string[] args)
 		{
+			Console.Clear();
 			Console.ForegroundColor = ConsoleColor.Green;
 			Logo();
 			
@@ -48,7 +49,12 @@ namespace Termos
 			}
 			if (InputS2 == "#GAME")
 			{
-				Game();
+				//Game();
+				Time();
+			}
+			if (InputS2 == "#CLOCK")
+			{
+				Clock();
 			}
             else
             {
@@ -81,26 +87,50 @@ namespace Termos
 			Console.WriteLine(TimeS.ToString("\nHH:mm \n"));
 			Input();
 		}
-		public static void Game()
+		public static void Round()
 		{
-			var PXP = 0;
-			var PX = 0;
-			List<string> XL = new List<string> { "-", "-", "-", "-", "-" };
-			XL[PX] = "0";
-			Console.WriteLine("\n" + string.Join(" ", XL));
-			while (true)
+			Console.WriteLine("Number: ");
+			//string InputN =  Convert.ToDecimal(Console.ReadLine());
+			//Console.WriteLine(Math.Round(InputN));
+			Input();
+		}
+		public static void Clock()
+		{
+			Console.Clear();
+			var TimeC = DateTime.Now;
+			var TimeC2 = TimeC;
+			Console.WriteLine(TimeC.ToString("\nHH:mm \n"));
+			while(true)
 			{
-				var Key = Console.ReadKey();
-				if (Key.Key == ConsoleKey.D)
+				if (TimeC2 != DateTime.Now)
 				{
-					i
-					PX = PX + 1;
-					PXP = PX - 1;
-					XL[PXP] = "-";
-					XL[PX] = "0";
-					Console.WriteLine("\n" + string.Join(" ", XL));
+					TimeC = DateTime.Now;
+					Console.Clear();
+					TimeC2 = TimeC;
+					Console.WriteLine(TimeC.ToString("\nHH:mm \n"));
 				}
 			}
+			Input();
 		}
+		//public static void Game()
+		//{
+			//var PXP = 0;
+			//var PX = 0;
+			//List<string> XL = new List<string> { "-", "-", "-", "-", "-" };
+			//XL[PX] = "0";
+			//Console.WriteLine("\n" + string.Join(" ", XL));
+			//while (true)
+			//{
+				//var Key = ReadKey();
+				//if (Key.Key == ConsoleKey.D)
+				//{
+				//	PX = PX + 1;
+				//	PXP = PX - 1;
+				//	XL[PXP] = "-";
+				//	XL[PX] = "0";
+				//	Console.WriteLine("\n" + string.Join(" ", XL));
+				//}
+			//}
+		//}
 	}
 }
