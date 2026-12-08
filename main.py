@@ -54,14 +54,14 @@ def MissingNo():
 def Write():
     global AddFile
     AddFile = input("Add to File: ")
-    with open("Notes.txt", "a") as Note:
+    with open("Text.txt", "a") as Note:
         Note.write(AddFile + "\n")
     LoadWrite()
     BootCommand()
 
 
 def Read():
-    with open("Notes.txt") as RT:
+    with open("Text.txt") as RT:
         OutRead = RT.read()
         print(OutRead)
         BootCommand()
