@@ -13,6 +13,7 @@ namespace Termos
 		{
 			Console.Clear();
 			Console.ForegroundColor = ConsoleColor.Green;
+			Boot();
 			
 		}
 
