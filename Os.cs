@@ -20,7 +20,7 @@ namespace Termos
 		public static void Boot()
 		{
 			Console.WriteLine("Kodanjf1313");
-			Thread.Sleep(2);
+			Thread.Sleep(2000);
 			Console.Clear();
 			Screen();
 		}
