@@ -14,7 +14,7 @@ namespace Termos
 			Console.Clear();
 			Console.ForegroundColor = ConsoleColor.Green;
 			Boot();
-			
+
 		}
 
 		public static void Boot()
@@ -38,23 +38,23 @@ namespace Termos
   | |   | _|  |   / | |\/| | | (_) | \__ \
   |_|   |___| |_|_\ |_|  |_|  \___/  |___/
 ");
-		Console.WriteLine("\nTermos: Os Build 1B");
-        Input();
+			Console.WriteLine("\nTermos: Os Build 1B");
+			Input();
 		}
 
 		public static void Input()
 		{
 			Console.WriteLine("What to do?");
 			string InputS = Console.ReadLine();
-            String InputS2 = InputS.ToUpper();
-            if (InputS2 == "#INFO")
-            {
-                Logo();
-            }
-            if (InputS2 == "#MISSINGNO")
-            {
-                MN();
-            }
+			String InputS2 = InputS.ToUpper();
+			if (InputS2 == "#INFO")
+			{
+				Logo();
+			}
+			if (InputS2 == "#MISSINGNO")
+			{
+				MN();
+			}
 			if (InputS2 == "#COMMANDS")
 			{
 				Help();
@@ -76,14 +76,22 @@ namespace Termos
 			{
 				Read();
 			}
-            else
-            {
-                Input();
-            }
+			if (InputS2 == "#WRITEFILE")
+			{
+				Read();
+			}
+			if (InputS2 == "#POWEROFF")
+			{
+				Environment.Exit(0);
+			}
+			else
+			{
+				Input();
+			}
 		}
-        public static void MN()
+		public static void MN()
 		{
-            Console.WriteLine(@"
+			Console.WriteLine(@"
            ┌───┐
            |#  |
            |   |
@@ -91,14 +99,20 @@ namespace Termos
        | #     |
        └───────┘
 ");
-            Input();
-        }
+			Input();
+		}
 		public static void Help()
 		{
 			Console.WriteLine("\nInfo: Displays System Infomation");
 			Console.WriteLine("\nCommands: What This Is");
 
-			Console.WriteLine("\nTime: Whats the time");
+			Console.WriteLine("\nTime: Whats the time\n");
+
+			Console.WriteLine(@"Clock: 100% Good Time");
+			Console.WriteLine("\nPowerOff: Powers Off");
+
+			Console.WriteLine("WRITEFILE: Writes to file");
+			Console.WriteLine("READFILE: Reads file");
 			Input();
 		}
 		public static void Time()
@@ -120,7 +134,7 @@ namespace Termos
 			var TimeC = DateTime.Now;
 			var TimeC2 = TimeC;
 			Console.WriteLine(TimeC.ToString("\nHH:mm \n"));
-			while(true)
+			while (true)
 			{
 				if (TimeC2 != DateTime.Now)
 				{
@@ -130,9 +144,14 @@ namespace Termos
 					Console.WriteLine(TimeC.ToString("\nHH:mm \n"));
 				}
 			}
-			Input();
 		}
 		public static void Read()
+		{
+			string fileText = File.ReadAllText("Text.txt");
+			Console.WriteLine(fileText);
+			Input();
+		}
+		public static void Write()
 		{
 			string fileText = File.ReadAllText("Text.txt");
 			Console.WriteLine(fileText);
@@ -171,23 +190,23 @@ namespace Termos
 		}
 		//public static void Game()
 		//{
-			//var PXP = 0;
-			//var PX = 0;
-			//List<string> XL = new List<string> { "-", "-", "-", "-", "-" };
-			//XL[PX] = "0";
-			//Console.WriteLine("\n" + string.Join(" ", XL));
-			//while (true)
-			//{
-				//var Key = ReadKey();
-				//if (Key.Key == ConsoleKey.D)
-				//{
-				//	PX = PX + 1;
-				//	PXP = PX - 1;
-				//	XL[PXP] = "-";
-				//	XL[PX] = "0";
-				//	Console.WriteLine("\n" + string.Join(" ", XL));
-				//}
-			//}
+		//var PXP = 0;
+		//var PX = 0;
+		//List<string> XL = new List<string> { "-", "-", "-", "-", "-" };
+		//XL[PX] = "0";
+		//Console.WriteLine("\n" + string.Join(" ", XL));
+		//while (true)
+		//{
+		//var Key = ReadKey();
+		//if (Key.Key == ConsoleKey.D)
+		//{
+		//	PX = PX + 1;
+		//	PXP = PX - 1;
+		//	XL[PXP] = "-";
+		//	XL[PX] = "0";
+		//	Console.WriteLine("\n" + string.Join(" ", XL));
+		//}
+		//}
 		//}
 	}
 }
