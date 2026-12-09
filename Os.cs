@@ -138,6 +138,37 @@ namespace Termos
 			Console.WriteLine(fileText);
 			Input();
 		}
+		public static void Frame()
+		{
+			Console.WriteLine(@"                                                                                 
+                                                                                
+                                                                                
+                                ,,:::,.                                         
+                            @@@@@@@@@@@@@@@I                                    
+                           @@@#         @@@@@                                   
+                          @@@&  .         @@@                                   
+           .              @@@  @@@ @@#    Y@@M                                  
+                         .@@@      IM      @@@                                  
+                         &@@X              @@@                                  
+                         @@@   @@@@@@@     @@@                                  
+                         @@@   @@@@@@@:  0@@@&                                  
+                         @@@,X        @@@@@@                                    
+                          @@@@@@@@@@@@@@@;                                      
+                           @@@@@W O@@@@@                                        
+                           !@@@      i@@@Z                                      
+                           @@@         @@@                                      
+                          @@@           @@@                                     
+                         @@@M           @@@                                     
+                        ;@@@            @@@                                     
+                        @@@             #@@!                                    
+     .                 @@@Q             8@@O                                    
+                       @@@              &@@O                                    
+                      .@@@              @@@,                                    
+        .              @@@              @@@                                     
+                       @@@              @@@                                     
+");
+
+		}
 		//public static void Game()
 		//{
 			//var PXP = 0;
