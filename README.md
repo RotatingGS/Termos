@@ -1,3 +1,5 @@
+Flashing Symbols Warning.
+
 <p1> <img width="512" height="384" alt="image_a1de87" src="https://github.com/user-attachments/assets/22a2fdf3-bc03-4593-82f4-2cc3c1fa5f27" /> </p1>
 
 <p2> This is a Dos Style os. </p2>
